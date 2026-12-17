@@ -88,6 +88,8 @@ footer{background:#060709;padding:28px 0;color:#858484}
 @media(max-width:760px){.portfolio-categories{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:25px}.portfolio-category{padding:14px 8px;font-size:8px;letter-spacing:1.3px}.category-panel{padding:30px 22px;min-height:170px}}
 
 .graduation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:start}.graduation-grid img{display:block;width:100%;height:auto;border:1px solid var(--line)}@media(max-width:760px){.graduation-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}@media(max-width:420px){.graduation-grid{grid-template-columns:1fr}}
+.wedding-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:0 22px}
+.wedding-list img{aspect-ratio:4/5;object-fit:cover}
 .wedding-album{display:block;max-width:620px;margin-top:28px}
 .wedding-album img{display:block;width:100%;height:auto;border:1px solid var(--line)}
 .wedding-album:hover .caption{color:var(--wine2)}
@@ -122,10 +124,16 @@ footer{background:#060709;padding:28px 0;color:#858484}
 </div>
 <div class="category-panels">
 <section class="category-panel" id="panel-weddings" role="tabpanel" aria-labelledby="tab-weddings"><div class="label">01 — Сватбена фотография</div><h3>Сватби</h3><p>Сватбени кадри — от подготовката до последния танц.</p>
+<div class="wedding-list">
 <a class="wedding-album" href="weddings/weddings/mimi-georgi/index.html">
 <img loading="lazy" decoding="async" src="weddings/weddings/mimi-georgi/cover.jpg" alt="">
 <span class="caption"><span>Мими и Георги</span><span>Виж албума →</span></span>
-</a></section>
+</a>
+<a class="wedding-album" href="weddings/weddings/plamena-diyan/index.html">
+<img loading="lazy" decoding="async" src="weddings/weddings/plamena-diyan/cover.webp" alt="">
+<span class="caption"><span>Пламена и Диян</span><span>Виж албума →</span></span>
+</a>
+</div></section>
 <section class="category-panel" id="panel-baptisms" role="tabpanel" aria-labelledby="tab-baptisms" hidden><div class="label">02 — Светли семейни моменти</div><h3>Кръщенета</h3><p>Самостоятелна галерия за кръщенета и семейни спомени. Изпратете снимките и ще ги добавим тук.</p></section>
 <section class="category-panel" id="panel-birthdays" role="tabpanel" aria-labelledby="tab-birthdays" hidden><div class="label">03 — Празнични мигове</div><h3>Рождени дни</h3><p>Галерия за детски и семейни рождени дни, усмивки и празнична атмосфера. Изпратете снимките и ще ги добавим тук.</p></section>
 <section class="category-panel" id="panel-events" role="tabpanel" aria-labelledby="tab-events" hidden><div class="label">04 — Специални поводи</div><h3>Други събития</h3><p>Място за юбилеи, семейни тържества и всички останали специални поводи. Изпратете снимките и ще ги добавим тук.</p></section>
